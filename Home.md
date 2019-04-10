@@ -14,8 +14,8 @@ Hey | 😃 👋 | thanks for checking out *ANSiTerm2*!
 
 Why *ANSiTerm2*? Because there's nothing else like it!
 
-ANSiTerm2 was created to fill a somewhat recent gap in the lack of free and useable BBS client on the latest
-versions of macOS. This stems from the pitfalls and issues I encountered trying to run a useable BBS client on a brand new Mac. I've detailed some of these issues below:
+ANSiTerm2 was created to fill a somewhat recent gap in the lack of a free and useable BBS client on the latest
+versions of macOS. This stems from the pitfalls and issues I encountered trying to run a BBS client on a brand new Mac. I've detailed some of the issues I experienced below:
 
 - [SyncTERM](http://syncterm.bbsdev.net/) is [DOA](https://sourceforge.net/p/syncterm/feature-requests/10/). Due to [SIP](https://support.apple.com/en-us/HT204899) and a unmaintained code base, SyncTERM's frameworks are unsigned and filled with imminent crashes. This effectively curbs it's use on newer macOS machines.
 
